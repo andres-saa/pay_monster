@@ -1,0 +1,8 @@
+# Entorno y secretos
+.env
+.venv/
+venv/
+__pycache__/
+
+# Logs (revisión local)
+logs/
